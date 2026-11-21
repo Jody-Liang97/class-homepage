@@ -1,5 +1,18 @@
 [
   {
+    "id": "ca-summary-jody",
+    "title": "复变函数：全书梳理",
+    "category": "course",
+    "courseId": "complex-analysis",
+    "subject": "复变函数B",
+    "fileType": "PDF",
+    "downloadUrl": "/files/resources/complex-analysis/ca-summary-jody.pdf",
+    "source": "作者：梁九畦",
+    "updatedAt": "2026-11-22",
+    "description": "复变函数全书梳理。",
+    "tags": ["复变", "完整知识点脉络"]
+  },
+  {
     "id": "ca-exam-papers",
     "title": "复变函数：往年题汇总",
     "category": "course",
