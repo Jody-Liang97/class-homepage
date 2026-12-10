@@ -1,5 +1,18 @@
 [
   {
+    "id": "emc-ch4-summary",
+    "title": "电磁学C：第四章总结",
+    "category": "course",
+    "courseId": "electromagnetism-c",
+    "subject": "电磁学C",
+    "fileType": "PDF",
+    "downloadUrl": "/files/resources/electromagnetism-c/emc-ch4-summary.pdf",
+    "source": "作者：梁九畦",
+    "updatedAt": "2026-12-10",
+    "description": "电磁学C第四章全手写总结，完全参考老师上课的 PPT。",
+    "tags": ["电磁学C", "第四章", "PPT总结"]
+  },
+  {
     "id": "ca-summary-jody",
     "title": "复变函数：全书梳理",
     "category": "course",

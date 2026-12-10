@@ -1,5 +1,25 @@
 [
   {
+    "id": "undergraduate-research-program-26-autumn",
+    "title": "大学生研究计划申报",
+    "type": "other",
+    "summary": "2026-2027学年“大学生研究计划”申报启动，详见通知https://www.teach.ustc.edu.cn/notice/notice-teaching/20717.html。",
+    "details": "2026-2027学年“大学生研究计划”申报启动，详见通知https://www.teach.ustc.edu.cn/notice/notice-teaching/20717.html。",
+    "startAt": "2026-11-26T00:00:00+08:00",
+    "endAt": "2026-12-22T23:59:00+08:00",
+    "location": "综合教务系统"
+  },
+  {
+    "id": "lab-exchange-activity-26-autumn",
+    "title": "大学生研究计划实验室交流活动",
+    "type": "other",
+    "summary": "为方便学生了解学院实验室、选择大研导师和项目，学院将面向本科生举办实验室交流日活动。各导师实验室将现场海报宣传和讲解，由实验室专门人员面对面介绍研究方向、在研项目，以及本科生参与大研、选择本科导师进实验室的相关情况。",
+    "details": "为方便学生了解学院实验室、选择大研导师和项目，学院将面向本科生举办实验室交流日活动。各导师实验室将现场海报宣传和讲解，由实验室专门人员面对面介绍研究方向、在研项目，以及本科生参与大研、选择本科导师进实验室的相关情况。",
+    "startAt": "2026-12-13T14:00:00+08:00",
+    "endAt": "2026-11-30T16:00:00+08:00",
+    "location": "高新校区1号学科楼一楼大厅"
+  },
+  {
     "id": "book-money-check-26-autumn",
     "title": "教材账目核对",
     "type": "other",
@@ -8,16 +28,6 @@
     "startAt": "2026-11-03T12:00:00+08:00",
     "endAt": "2026-11-30T23:59:00+08:00",
     "location": "线上"
-  },
-  {
-    "id": "camping-activity",
-    "title": "露营活动",
-    "type": "league-activity",
-    "summary": "露营活动，希望在繁忙的期中考试之后给大家带来一个开心的集体活动，放松心情，增进友情。活动待定，具体时间地点待定。下面的时间仅供参考。",
-    "details": "目前有初步想法，班委们在努力 brainstorming 了，大家有什么想法或者建议欢迎联系班长。活动待定，具体时间地点确定后另行通知。",
-    "startAt": "2026-11-28T10:30:00+08:00",
-    "endAt": "2026-11-28T16:30:00+08:00",
-    "location": "待定"
   },
   {
     "id": "november-class-meeting",
