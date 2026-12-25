@@ -1,5 +1,70 @@
 [
   {
+    "id": "emc-ch6-summary",
+    "title": "电磁学C：第六章总结",
+    "category": "course",
+    "courseId": "electromagnetism-c",
+    "subject": "电磁学C",
+    "fileType": "PDF",
+    "downloadUrl": "https://pan.ustc.edu.cn/share/index/49952b6e9f924e88a58e",
+    "source": "作者：梁九畦",
+    "updatedAt": "2026-12-25",
+    "description": "电磁学C第六章全手写总结，完全参考老师上课的 PPT。",
+    "tags": ["电磁学C", "第六章", "电磁感应","PPT总结"]
+  },
+  {
+    "id": "emc-ch5-summary",
+    "title": "电磁学C：第五章总结",
+    "category": "course",
+    "courseId": "electromagnetism-c",
+    "subject": "电磁学C",
+    "fileType": "PDF",
+    "downloadUrl": "https://pan.ustc.edu.cn/share/index/091b9f09ef694833b251",
+    "source": "作者：梁九畦",
+    "updatedAt": "2026-12-25",
+    "description": "电磁学C第五章全手写总结，完全参考老师上课的 PPT。",
+    "tags": ["电磁学C", "第五章", "磁性介质","PPT总结"]
+  },
+  {
+    "id": "ca-notebook",
+    "title": "复变函数课件笔记",
+    "category": "course",
+    "courseId": "complex-analysis",
+    "subject": "复变函数B",
+    "fileType": "PDF",
+    "downloadUrl": "https://pan.ustc.edu.cn/share/index/1dac8c480ce6406fbf47",
+    "source": "作者：徐俊睿",
+    "updatedAt": "2026-12-25",
+    "description": "复变函数课件笔记。",
+    "tags": ["复变", "手写笔记"]
+  },
+  {
+    "id": "emc-notebook",
+    "title": "电磁学C：课件笔记",
+    "category": "course",
+    "courseId": "electromagnetism-c",
+    "subject": "电磁学C",
+    "fileType": "PDF",
+    "downloadUrl": "https://pan.ustc.edu.cn/share/index/42232001f2b84f03b3b6",
+    "source": "作者：徐俊睿",
+    "updatedAt": "2026-12-25",
+    "description": "电磁学C手写笔记",
+    "tags": ["电磁学C", "笔记","手写"]
+  },
+  {
+    "id": "emc-final-exam-review",
+    "title": "电磁学C：期末复习总结",
+    "category": "course",
+    "courseId": "electromagnetism-c",
+    "subject": "电磁学C",
+    "fileType": "PDF",
+    "downloadUrl": "https://pan.ustc.edu.cn/share/index/d38c8c947e1f4c42af34",
+    "source": "作者：徐俊睿",
+    "updatedAt": "2026-12-25",
+    "description": "电磁学C期末复习总结",
+    "tags": ["电磁学C", "期末复习"]
+  },
+  {
     "id": "emc-ch4-summary",
     "title": "电磁学C：第四章总结",
     "category": "course",
@@ -10,7 +75,7 @@
     "source": "作者：梁九畦",
     "updatedAt": "2026-12-10",
     "description": "电磁学C第四章全手写总结，完全参考老师上课的 PPT。",
-    "tags": ["电磁学C", "第四章", "PPT总结"]
+    "tags": ["电磁学C", "第四章","静磁场", "PPT总结"]
   },
   {
     "id": "ca-summary-jody",
