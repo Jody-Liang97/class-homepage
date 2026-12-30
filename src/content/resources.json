@@ -1,5 +1,18 @@
 [
   {
+    "id": "gt-h-summary",
+    "title": "图论H：要点提炼",
+    "category": "course",
+    "courseId": "graph-theory",
+    "subject": "图论",
+    "fileType": "PDF",
+    "downloadUrl": "https://pan.ustc.edu.cn/share/index/d54b7a910b474153be3b",
+    "source": "作者：陈虹伊",
+    "updatedAt": "2026-12-26",
+    "description": "图论H要点总结。总结了图论中比较重点的知识点，考前可以看看。",
+    "tags": ["图论H", "总结", "手写"]
+  },
+  {
     "id": "emc-ch6-summary",
     "title": "电磁学C：第六章总结",
     "category": "course",
